@@ -1,0 +1,19 @@
+.pause {
+  position: absolute;
+  left: 48.51%;
+  top: 5.24%;
+  width: 4.06%;
+  display: flex;
+  gap: 12%;
+}
+.pause__bar { width: 44%; }
+
+@media (max-width: 599px) {
+  .pause { left: 50.07%; top: 2.52%; width: 2.75%; }
+}
+
+.pause { transform: scale(0); transition: transform 0.25s; }
+
+.scene:has(.clock:hover) .pause,
+.scene:has(.stopwatch:hover) .pause,
+.scene:has(.calc__key--pause:hover) .pause { transform: scale(1); }

@@ -1,0 +1,26 @@
+.label {
+  left: 57.6%;
+  top: 93.1%;
+  width: 30.6%;
+  aspect-ratio: 1055 / 279;
+  font-size: 1.38em;
+}
+
+.label__tag     { left: 14.4%; top: 12.9%; width: 93.3%; }
+.label__string  { left: -0.5%; top: -4.7%; width: 30.9%; }
+.label__line    { left: 30.8%; line-height: 1; }
+.label__line--1 { top: 43.4%; }
+.label__line--2 { top: 65.2%; }
+
+@media (max-width: 599px) {
+  .label { left: 46.73%; top: 96.47%; width: 51.89%; font-size: 2.35em; }
+}
+
+.label:hover { animation: tag-shake 0.1s linear infinite alternate; }
+.label:hover .text { background-image: url("../images/paper/paper-yellow.png"); }
+.label:hover .change .change__new { opacity: 1; }
+
+@keyframes tag-shake {
+  from { transform: rotate(-1.2deg); }
+  to   { transform: rotate(1.2deg); }
+}

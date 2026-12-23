@@ -1,0 +1,30 @@
+.stopwatch {
+  left: 26.7%;
+  top: 77.8%;
+  width: 19.1%;
+  aspect-ratio: 658 / 648;
+}
+
+.stopwatch__body   { left: -1.1%; top: -1.4%; width: 113.2%; }
+.stopwatch__crown  { left: -0.8%; top: -1.2%; width: 41.9%; }
+.stopwatch__marks  { left: 13.4%; top: 9.7%; width: 79.8%; }
+.stopwatch__logo   { left: 27.5%; top: 49.7%; width: 20.7%; }
+.stopwatch__hand-1 { left: 47.9%; top: 25%; width: 8.2%; transform-origin: 50.9% 89.8%; }
+.stopwatch__hand-2 { left: 51.2%; top: 54.2%; width: 16.6%; transform-origin: 5% -0.3%; }
+.stopwatch__pin    { left: 49.1%; top: 51.4%; width: 6.2%; }
+
+@media (max-width: 599px) {
+  .stopwatch { left: 43.3%; top: 67.3%; width: 34%; }
+}
+
+.stopwatch__hand-1 { animation: long-hand 40s linear infinite; }
+.stopwatch__hand-2 { animation: short-hand 40s linear infinite; }
+
+@keyframes long-hand {
+  60%  { transform: rotate(2turn); }
+  100% { transform: rotate(12turn); }
+}
+@keyframes short-hand {
+  60%  { transform: rotate(60deg); }
+  100% { transform: rotate(360deg); }
+}

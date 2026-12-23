@@ -1,0 +1,26 @@
+.case__body--top      { left: 3.54%; top: 7.03%; width: 93.88%; }
+.case__handle--top    { left: 30.58%; top: 3.68%; width: 39.89%; }
+.case__frame--top     { left: 6.7%; top: 8.55%; width: 87.55%; }
+.case__panel--top     { left: 7.69%; top: 9.01%; width: 85.7%; }
+.case__body--bottom   { left: 3.37%; top: 51.01%; width: 94.02%; }
+.case__handle--bottom { left: 30.49%; top: 90.29%; width: 39.86%; }
+.case__frame--bottom  { left: 6.7%; top: 52.18%; width: 87.55%; }
+.case__panel--bottom  { left: 7.37%; top: 52.58%; width: 85.67%; }
+
+.case__body, .case__handle, .case__frame { z-index: 1; }
+.case__panel { z-index: 3; }
+
+@media (max-width: 599px) {
+  .case__body--top      { left: 6.74%; top: 3.1%; width: 90.16%; }
+  .case__handle--top    { left: 32.37%; top: 1.98%; width: 38.22%; }
+  .case__frame--top     { left: 9.1%; top: 4.02%; width: 84.75%; }
+  .case__panel--top     { left: 10.18%; top: 4.24%; width: 82.83%; }
+  .case__body--bottom   { left: 6.64%; top: 49.94%; width: 90.26%; }
+  .case__handle--bottom { left: 32.37%; top: 95.29%; width: 38.07%; }
+  .case__frame--bottom  { left: 9.1%; top: 50.58%; width: 84.75%; }
+  .case__panel--bottom  { left: 10.18%; top: 50.79%; width: 82.83%; }
+}
+
+.case__handle { transition: transform 0.3s; }
+.case__handle--top:hover    { transform: translateY(-8%); }
+.case__handle--bottom:hover { transform: translateY(8%); }

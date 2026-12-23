@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" stroke-linecap="round" stroke-linejoin="round">
+  <!-- корпус и кнопки -->
+  <path d="M18 5h6v5h-6z" fill="#3b4e9b" stroke="#3b4e9b" stroke-width="2"/>
+  <path d="M32 12l3-3" stroke="#3b4e9b" stroke-width="4"/>
+  <circle cx="21" cy="25" r="15" fill="#dbe077" stroke="#3b4e9b" stroke-width="4"/>
+  <!-- стрелки -->
+  <path d="M21 17v8l5 3" fill="none" stroke="#14223d" stroke-width="2.6"/>
+</svg>

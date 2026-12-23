@@ -1,0 +1,27 @@
+.glasses {
+  left: 50.9%;
+  top: 82.4%;
+  width: 36.9%;
+  aspect-ratio: 1272 / 297;
+}
+
+.glasses__temples  { left: 3.1%; top: 10.8%; width: 96.7%; }
+.glasses__lens-1   { left: 8.6%; top: 14.5%; width: 31.3%; }
+.glasses__lens-2   { left: 58.6%; top: 8.1%; width: 34.3%; }
+.glasses__frame    { left: -1.8%; top: -7.7%; width: 106.2%; }
+.glasses__shine--1 { left: 10.1%; top: 16.2%; width: 22.9%; }
+.glasses__shine--2 { left: 58.3%; top: 13.5%; width: 28.2%; }
+
+@media (max-width: 599px) {
+  .glasses { left: 18.8%; top: 91.7%; width: 64.1%; }
+}
+
+.glasses:hover .change .change__new { opacity: 1; }
+
+.glasses__shine    { animation: shine 1.5s ease-in-out infinite alternate; }
+.glasses__shine--2 { animation-delay: -1.3s; }
+
+@keyframes shine {
+  from { opacity: 0.25; transform: translateX(-7%); }
+  to   { opacity: 1; transform: translateX(9%); }
+}

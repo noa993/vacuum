@@ -1,0 +1,65 @@
+.calc {
+  left: 12.6%;
+  top: 55.2%;
+  width: 36.4%;
+  aspect-ratio: 1253 / 602;
+  font-size: 1.83em;
+}
+
+.calc__body        { left: -3%; top: -5.1%; width: 109.7%; }
+.calc__screen      { left: 4.9%; top: 9.8%; width: 51.6%; }
+.calc__key--1      { left: 5%; top: 45.7%; width: 19.7%; }
+.calc__key--2      { left: 26.3%; top: 45.7%; width: 20%; }
+.calc__key--3      { left: 47.5%; top: 45.5%; width: 19.9%; }
+.calc__key--4      { left: 5%; top: 61.5%; width: 20%; }
+.calc__key--5      { left: 26.4%; top: 61.5%; width: 20%; }
+.calc__key--6      { left: 47.5%; top: 61.6%; width: 19.8%; }
+.calc__key--7      { left: 5.3%; top: 77.7%; width: 19.8%; }
+.calc__key--8      { left: 26.6%; top: 77.7%; width: 19.9%; }
+.calc__key--9      { left: 47.6%; top: 78.4%; width: 19.8%; }
+.calc__key--play   { left: 55.3%; top: 9.8%; width: 12.5%; }
+.calc__key--pause  { left: 55.4%; top: 26.6%; width: 12.3%; }
+.calc__key--delete { left: 66.1%; top: 10.8%; width: 31%; }
+.calc__key--plus   { left: 66.2%; top: 38.5%; width: 31%; }
+.calc__key--minus  { left: 66.6%; top: 67.1%; width: 30.9%; }
+
+.calc__label {
+  position: absolute;
+  left: 6.5%;
+  top: 16%;
+  width: 77%;
+  text-align: center;
+  line-height: 1;
+  background-image: url("../images/paper/paper-yellow.png");
+}
+.calc__label--word { left: 5%; width: 84%; font-size: 1.35em; }
+
+.calc__sum {
+  position: absolute;
+  left: 31%;
+  top: 15%;
+  font-family: "Vakuum Stitch", sans-serif;
+  font-size: 1.75em;
+  line-height: 1.3;
+  background-image: url("../images/paper/paper-blue.png");
+}
+
+@media (max-width: 1023px) {
+  .calc__label { background-image: url("../images/paper/paper-dark.png"); }
+  .calc__sum   { background-image: url("../images/paper/paper-light.png"); }
+  .calc__blue  { display: none; }
+}
+
+@media (max-width: 599px) {
+  .calc { left: 18.2%; top: 52.9%; width: 65.9%; font-size: 3.32em; }
+}
+
+.calc__sum                     { width: 0; overflow: hidden; transition: width 1.2s steps(9); }
+.calc__screen:hover .calc__sum { width: 3.3em; }
+
+.calc__key picture       { transition: filter 0.2s; }
+.calc__key:hover picture { filter: brightness(0.55); }
+.scene:has(.glasses:hover) .calc__label { background-image: url("../images/paper/paper-light.png"); }
+
+.notebook__list { transition: opacity 0.4s; }
+.scene:has(.calc__key--delete:hover) .notebook__list { opacity: 0; }

@@ -1,0 +1,40 @@
+.hinge__base    { left: 13.49%; top: 46.26%; width: 73.92%; }
+.hinge__light   { left: 14.45%; top: 44.94%; width: 71.51%; }
+.hinge__band--1 { left: 14.62%; top: 46.91%; width: 71.57%; }
+.hinge__band--2 { left: 14.68%; top: 49.36%; width: 71.48%; }
+
+.hinge { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.hinge__line { pointer-events: auto; }
+
+.hinge__line {
+  left: 15.35%;
+  width: 69.34%;
+  display: flex;
+  overflow: hidden;
+  font-size: 1.81em;
+  line-height: 1.5;
+}
+.hinge__line--1 { top: 47.85%; }
+.hinge__line--2 { top: 50.08%; }
+
+.hinge__text { white-space: pre; }
+
+@media (max-width: 599px) {
+  .hinge__light   { left: 17.22%; top: 47.91%; width: 67.98%; }
+  .hinge__base    { display: none; }
+  .hinge__band--1 { left: 17.51%; top: 48.52%; height: 1.41%; width: 66.9%; }
+  .hinge__band--2 { left: 17.51%; top: 49.5%; height: 1.41%; width: 66.9%; }
+  .hinge__line    { left: 18.2%; width: 64.73%; font-size: 3.74em; }
+  .hinge__line--1 { top: 48.63%; }
+  .hinge__line--2 { top: 49.61%; }
+}
+
+.hinge__text { animation: run 26s linear infinite; }
+
+.hinge__line--2 .hinge__text { animation-direction: reverse; }
+
+@keyframes run {
+  to { transform: translateX(-100%); }
+}
+
+.hinge__line:hover .hinge__text { animation-play-state: paused; }
